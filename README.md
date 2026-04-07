@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Wall Calendar — Interactive React Component
+
+A polished, interactive wall calendar built with **Next.js 14**, **TypeScript**, **Framer Motion**, **Three.js**, and **shadcn/ui**.
+
+## Features
+
+- **Wall Calendar Aesthetic** — Spiral binding, hero image per month, wave SVG divider, paper-like card with depth shadow
+- **Day Range Selector** — Click start date, hover to preview range, click end date to confirm. Clear visual states for start, end, and in-between days
+- **Integrated Notes** — Add notes scoped to a selected date range or the whole month. Edit/delete inline. Persisted to `localStorage`
+- **Three.js Particle Background** — Ambient floating particles rendered via WebGL
+- **Framer Motion Animations** — Page entrance, month image crossfade, range indicator slide-in, note list animations
+- **Fully Responsive** — Works on mobile (stacked) and desktop. Touch-friendly tap targets
+- **Month-specific Hero Images** — Each month loads a unique Unsplash photo
+- **Today Indicator** — Ring highlight on today's date
+- **Weekend Coloring** — SAT/SUN highlighted in blue, matching the reference design
+- **Tooltip Note Indicators** — Dot on days with notes, tooltip shows count
+
+## Tech Stack
+
+| Library | Purpose |
+|---|---|
+| Next.js 15 + TypeScript | Framework |
+| Tailwind CSS v4 | Styling |
+| shadcn/ui (base-ui) | UI primitives (Tooltip, Badge, Textarea, Button) |
+| Framer Motion | Animations |
+| Three.js | WebGL particle background |
+| date-fns | Date math |
+| lucide-react | Icons |
+| localStorage | Notes persistence |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Navigate months** — Use the arrow buttons on the hero image (top-right)
+2. **Select a date range** — Click a start date, hover to preview, click an end date
+3. **Clear selection** — Click the ✕ in the range indicator bar
+4. **Add a note** — Type in the notes textarea and press Enter or click +
+5. **Edit/delete notes** — Hover a note to reveal edit/delete icons
+6. **Go to today** — Click the ↺ button between the arrows
